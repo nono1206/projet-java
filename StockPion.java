@@ -13,9 +13,11 @@ public class StockPion extends JPanel {
     	
     	for(int i=0; i<6; i++) {
             for(int j=0; j<2; j++) {
-            	Case c= new Case(Color.pink, j, i, 1);
-            	monStockPion[i][j]= c;
-            	add(c);
+            	Case c= new Case(Color.pink, j, i, 1);   //créer une case vide c
+            	Pion p= new Pion(couleur);               //créer un pion p de la couleur utilisé plus haut 
+            	c.setPion(p);                            //mettre le pion p dans la case c
+            	monStockPion[i][j]= c;                   //mettre la case vide dans le tableau 
+            	add(c);                                  //afficher les cases
             }
         }
     }
