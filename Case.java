@@ -65,6 +65,11 @@ public final static int LG = 300;
 		        System.out.println(this.couleurFond);
 		        
     		}
+    		else {
+    			this.pion = null;
+    			this.occupe = false;
+    			setIcon(null);
+    		}
     	 }
     
       
@@ -74,15 +79,15 @@ public final static int LG = 300;
     }
 
     public int getTypeCase() {
-        return TypeCase;
+        return typeCase;
     }
 
     public int getOrdonnee() {
-        return Ordonnee;
+        return ordonnee;
     }
 
     public boolean isOccupe() {
-	// A completer      
+    	return occupe;
     }
 
 
@@ -210,7 +215,7 @@ public final static int LG = 300;
     }
 
     public String toString(){
-	// A completer
+	return "Case ("+ abscisse +", "+ordonnee +")";
     }
 }
 
